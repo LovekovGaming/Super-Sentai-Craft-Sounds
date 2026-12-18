@@ -7,5 +7,4 @@ execute if score @s ssc.seq1 matches 21 run title @a[scores={ssc.configs.sound_s
 execute if score @s ssc.seq1 matches 41 run title @a[scores={ssc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.supersentaicraft.lupat.masqueraise","color":"gray"}
 execute if score @s ssc.seq1 matches 148 run function ssc_snd:play_global {name:"supersentaicraft:vs_changer_standby_lupin",scope:"change_snd"}
 
-execute if score @s ssc.seq1 matches ..205 run return 0
-scoreboard players set @s ssc.seq1 147
+execute if score @s ssc.seq1 matches 206.. run scoreboard players set @s ssc.seq1 147

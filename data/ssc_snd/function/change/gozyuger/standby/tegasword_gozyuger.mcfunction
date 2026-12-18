@@ -6,5 +6,4 @@ execute if score @s ssc.seq1 matches 52 run title @a[scores={ssc.configs.sound_s
 execute if score @s ssc.seq1 matches 64 run title @a[scores={ssc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.supersentaicraft.gozyuger.strongest_pinnacle_universe","color":"aqua"}
 execute if score @s ssc.seq1 matches 83 run function ssc_snd:play_global {name:"supersentaicraft:ryotegasword_standby",scope:"change_snd"}
 
-execute if score @s ssc.seq1 matches ..257 run return 0
-scoreboard players set @s ssc.seq1 82
+execute if score @s ssc.seq1 matches 258.. run scoreboard players set @s ssc.seq1 82

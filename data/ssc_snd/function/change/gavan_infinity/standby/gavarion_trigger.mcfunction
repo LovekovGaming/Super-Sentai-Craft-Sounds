@@ -14,5 +14,4 @@ execute if score @s[advancements={ssc_snd:change/gavan_infinity/gavarion_trigger
 execute if score @s ssc.seq1 matches 61 run function ssc_snd:play_global {name:"supersentaicraft:gavarion_trigger_charge",scope:"change_snd"}
 execute if score @s ssc.seq1 matches 81 run function ssc_snd:play_global {name:"supersentaicraft:gavarion_trigger_standby",scope:"change_snd"}
 
-execute if score @s ssc.seq1 matches ..101 run return 0
-scoreboard players set @s ssc.seq1 80
+execute if score @s ssc.seq1 matches 102.. run scoreboard players set @s ssc.seq1 80

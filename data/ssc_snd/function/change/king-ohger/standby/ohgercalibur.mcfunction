@@ -21,5 +21,4 @@ execute if score @s ssc.seq1 matches 120 if score @s ssc.change-stage matches 3 
 execute if score @s ssc.seq1 matches 120 if score @s ssc.change-stage matches 4 run function ssc_snd:play_global {name:"supersentaicraft:ohgercalibur_standby_4",scope:"change_snd"}
 execute if score @s ssc.seq1 matches 120 if score @s ssc.change-stage matches 5 run function ssc_snd:play_global {name:"supersentaicraft:ohgercalibur_standby_5",scope:"change_snd"}
 
-execute if score @s ssc.seq1 matches ..157 run return 0
-scoreboard players set @s ssc.seq1 119
+execute if score @s ssc.seq1 matches 158.. run scoreboard players set @s ssc.seq1 119

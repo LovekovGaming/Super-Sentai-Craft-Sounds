@@ -36,5 +36,4 @@ execute if score @s ssc.seq1 matches 20 run advancement grant @s only ssc_snd:ch
 execute if score @s ssc.seq1 matches 41 run function ssc_snd:play_global {name:"supersentaicraft:vs_vehicle_ready",scope:"change_snd"}
 execute if score @s ssc.seq1 matches 64 run function ssc_snd:play_global {name:"supersentaicraft:vs_changer_standby",scope:"change_snd"}
 
-execute if score @s ssc.seq1 matches ..125 run return 0
-scoreboard players set @s ssc.seq1 63
+execute if score @s ssc.seq1 matches 126.. run scoreboard players set @s ssc.seq1 63

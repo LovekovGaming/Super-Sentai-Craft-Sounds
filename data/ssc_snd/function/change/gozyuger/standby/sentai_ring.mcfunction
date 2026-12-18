@@ -8,5 +8,4 @@ execute if score @s ssc.seq1 matches 57 run title @a[scores={ssc.configs.sound_s
 execute if score @s ssc.seq1 matches 68 run function ssc_snd:play_global {name:"supersentaicraft:tega_sword_standby_sentai",scope:"change_snd"}
 execute if score @s[advancements={ssc_snd:change/gozyuger/sentai_ring_standby={clap=true}}] ssc.seq1 matches 68 run function ssc_snd:play_global {name:"supersentaicraft:tega_sword_standby_clap_sentai",scope:"change_snd"}
 
-execute if score @s ssc.seq1 matches ..130 run return 0
-scoreboard players set @s ssc.seq1 63
+execute if score @s ssc.seq1 matches 131.. run scoreboard players set @s ssc.seq1 63

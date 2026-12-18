@@ -7,5 +7,4 @@ execute if score @s ssc.seq1 matches 47 run title @a[scores={ssc.configs.sound_s
 execute if score @s ssc.seq1 matches 66 run title @a[scores={ssc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.supersentaicraft.king-ohger.king_king_2","color":"red"}
 execute if score @s ssc.seq1 matches 85 run title @a[scores={ssc.configs.sound_subs=1},distance=..20] actionbar {"translate":"sound.supersentaicraft.king-ohger.king_king_1","color":"red"}
 
-execute if score @s ssc.seq1 matches ..104 run return 0
-scoreboard players set @s ssc.seq1 27
+execute if score @s ssc.seq1 matches 105.. run scoreboard players set @s ssc.seq1 27

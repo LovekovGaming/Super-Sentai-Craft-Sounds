@@ -9,5 +9,4 @@ execute if score @s ssc.seq1 matches 46 run title @a[scores={ssc.configs.sound_s
 execute if score @s ssc.seq1 matches 46 run function ssc_snd:play_global {name:"supersentaicraft:its_morphin_time",scope:"change_snd"}
 execute if score @s ssc.seq1 matches 74 run function ssc_snd:play_global {name:"supersentaicraft:morphin_brace_standby",scope:"change_snd"}
 
-execute if score @s ssc.seq1 matches ..110 run return 0
-scoreboard players set @s ssc.seq1 73
+execute if score @s ssc.seq1 matches 111.. run scoreboard players set @s ssc.seq1 73
